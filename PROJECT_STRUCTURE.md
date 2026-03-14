@@ -5,7 +5,7 @@
 All files have been reorganized with modern, descriptive names:
 
 ```
-structural-ai-api/
+deep-grammar/
 │
 ├── engine/                     # Core linguistic engine (was: src)
 │   ├── sonic/                  # Acoustic processing (was: acoustic)

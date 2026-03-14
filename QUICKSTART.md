@@ -12,7 +12,7 @@
 ### Option 1: Automated Setup (Recommended)
 
 ```bash
-cd structural-ai-api
+cd deep-grammar
 chmod +x setup.sh
 ./setup.sh
 ```
@@ -77,7 +77,7 @@ python -m src.pipeline  # Runs on port 5000
 
 ```bash
 # Terminal 2
-cd structural-ai-api
+cd deep-grammar
 npm install
 npm start  # Runs on port 3000
 ```

@@ -1,11 +1,11 @@
 {
-  "name": "structural-ai-api",
+  "name": "deep-grammar",
   "version": "1.0.0",
   "description": "Headless API for deep Chomskyan syntactic analysis and acoustic processing",
-  "main": "src/api/server.js",
+  "main": "engine/gateway/server.js",
   "scripts": {
-    "start": "node src/api/server.js",
-    "dev": "nodemon src/api/server.js",
+    "start": "node engine/gateway/server.js",
+    "dev": "nodemon engine/gateway/server.js",
     "test": "jest"
   },
   "keywords": [

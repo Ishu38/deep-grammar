@@ -5,7 +5,7 @@ import modal
 from modal import Image, App, gpu, Secret
 
 # Create Modal app
-app = modal.App("structural-ai-api")
+app = modal.App("deep-grammar")
 
 # Define GPU-accelerated image
 image = Image.debian_slim(python_version="3.11").pip_install(

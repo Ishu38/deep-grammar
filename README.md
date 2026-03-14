@@ -42,7 +42,7 @@ A production-ready API for deep Chomskyan syntactic analysis and acoustic proces
 1. **Clone the repository**
 ```bash
 git clone <repository-url>
-cd structural-ai-api
+cd deep-grammar
 ```
 
 2. **Create virtual environment**
@@ -189,7 +189,7 @@ docker-compose --profile cpu up structural-ai-cpu
 ## Project Structure
 
 ```
-structural-ai-api/
+deep-grammar/
 ├── engine/             # Core linguistic engine
 │   ├── sonic/          # Faster-Whisper integration
 │   ├── struct/         # spaCy structural parsing
